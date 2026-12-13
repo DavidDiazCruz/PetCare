@@ -1,0 +1,75 @@
+[
+  {
+    "id": "san-jose",
+    "service": "vet",
+    "name": "Clínica Vet San José",
+    "location": "Centro",
+    "rating": "4.9",
+    "reviews": 120,
+    "price": 45000,
+    "address": "Centro",
+    "hours": "Lun - Sáb: 8:00 am - 6:00 pm",
+    "description": "Consulta veterinaria y atención general para el bienestar de tu mascota.",
+    "image": "clinic.jpg"
+  },
+  {
+    "id": "vetmedic",
+    "service": "vet",
+    "name": "VetMedic Clínica Veterinaria",
+    "location": "Centro",
+    "rating": "4.8",
+    "price": 45000,
+    "address": "C. 8 # 18 - 46, Neiva",
+    "hours": "Lun - Sáb: 8:00 am - 6:00 pm",
+    "description": "Consulta veterinaria y orientación para el cuidado de tu mascota.",
+    "image": "Vetmedic.jpg"
+  },
+  {
+    "id": "medical-pets",
+    "service": "vet",
+    "name": "Medical Pets",
+    "location": "Norte",
+    "rating": "4.6",
+    "price": 40000,
+    "address": "Cartago y San José",
+    "hours": "Lun - Sáb: 8:00 am - 6:00 pm",
+    "description": "Atención veterinaria general para perros y gatos.",
+    "image": "MedicalPets.jpeg"
+  },
+  {
+    "id": "spa-canino",
+    "service": "spa",
+    "name": "Peluquería Spa Canino",
+    "location": "Centro",
+    "rating": "4.8",
+    "price": 35000,
+    "address": "Calle 10 # 4 - 20 - Centro",
+    "hours": "Lun - Sáb: 8:00 am - 6:00 pm",
+    "description": "Servicios de baño, corte de pelo e higiene a precios asequibles y buenas referencias.",
+    "image": "SpaCanino.jpeg"
+  },
+  {
+    "id": "grooming-norte",
+    "service": "spa",
+    "name": "Grooming & Mascotas Norte",
+    "location": "Norte",
+    "rating": "4.6",
+    "price": 40000,
+    "address": "Norte",
+    "hours": "Lun - Sáb: 8:00 am - 6:00 pm",
+    "description": "Peluquería, baño y cuidado del pelaje de tu mascota.",
+    "image": "Grooming.jpeg"
+  },
+  {
+    "id": "paseo-mascotas",
+    "service": "walk",
+    "name": "Paseo de Mascotas",
+    "location": "Centro",
+    "rating": "4.8",
+    "price": 15000,
+    "address": "Servicio de paseo en el Centro",
+    "hours": "Lun - Sáb: 8:00 am - 6:00 pm",
+    "description": "Mantén a tu mejor amigo activo, sano y libre de estrés con paseadores de confianza.",
+    "image": "Walk.jpeg"
+  }
+]

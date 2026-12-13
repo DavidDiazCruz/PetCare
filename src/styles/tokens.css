@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500&display=swap');
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #101515;
+  background: #e2f2f8;
+  --background: #e2f2f8;
+  --surface: #fff;
+  --text: #101515;
+  --muted: #465e66;
+  --brand: #1e6175;
+  --accent: #2d82c1;
+  --accent-text: #fff;
+  --border: #cdcdcd;
+  --line: #c5e1ec;
+  --photo: #bcdae3;
+  --star: #d98700;
+  --shadow: 0 3px 4px #0004;
+  --radius: 15px;
+  --nav-height: 62px;
+}
